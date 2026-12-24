@@ -17,6 +17,7 @@ abstract: "We consider the problem of learning high-performance Exploration/Expl
   the performances of the approach with R-max as well as with $\\epsilon$-Greedy strategies and
   the results are promising."
 pdf: http://proceedings.mlr.press/v24/castronovo12a/castronovo12a.pdf
+section: default
 layout: inproceedings
 series: Proceedings of Machine Learning Research
 id: castronovo12a
