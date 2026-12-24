@@ -29,6 +29,7 @@ lastpage: 10
 page: 1-10
 order: 1
 cycles: false
+bibtex_author: Castronovo, Michael and Maes, Francis and Fonteneau, Raphael and Ernst, Damien
 author:
 - given: Michael
   family: Castronovo

@@ -14,6 +14,7 @@ lastpage: i
 page: i-i
 order: 0
 cycles: false
+bibtex_author: Deisenroth, Marc Peter and Szepesv{\'{a}}ri, Csaba and Peters, Jan
 author:
 - given: Marc Peter
   family: Deisenroth
